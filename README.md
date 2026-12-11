@@ -2,7 +2,6 @@
 
 A spreadsheet-style habit tracker with a monthly check-in grid, analytics charts, three themes, and optional AI coaching powered by Google Gemini. Built with React 19, TypeScript, and Vite. All data is stored locally in your browser.
 
-> The project folder is named `hebittracker`; the app and npm package are named **ZenHabit Pro** (`zenhabit-pro`). It was generated with Google AI Studio.
 
 ## Features
 
