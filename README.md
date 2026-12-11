@@ -2,6 +2,7 @@
 
 A spreadsheet-style habit tracker with a monthly check-in grid, analytics charts, three themes, and optional AI coaching powered by Google Gemini. Built with React 19, TypeScript, and Vite. All data is stored locally in your browser.
 
+live link : https://zenhabit-pro.vercel.app
 
 ## Features
 
